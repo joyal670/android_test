@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="title_products">Products</string>
+    <string name="title_product_detail">Product detail</string>
+    <string name="cd_product_image">Product image</string>
+    <string name="cd_rating">Rating</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_add_to_cart">Add to cart</string>
+    <string name="label_rating">%1$.1f (%2$d reviews)</string>
+</resources>

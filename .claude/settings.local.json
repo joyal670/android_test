@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew :app:assembleDebug -q)",
+      "Bash(./gradlew :app:processDebugResources)",
+      "Bash(./gradlew clean *)"
+    ]
+  }
+}
